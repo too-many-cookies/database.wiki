@@ -1,4 +1,6 @@
-Welcome to the database wiki!
+## About
+
+The database schema is initiated on the first run by the Dockerfile. After initiation, the database schema is preserved in a persistent volume that can be reattached to updated versions of the database image.
 
 ## Diagram
 
