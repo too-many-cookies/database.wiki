@@ -13,5 +13,5 @@ Welcome to the database wiki!
 - `professor_feedback`: This table is used to store feedback from professors submitted on the operational analytics website as well as to link feedback to the professor who submitted it in case an administrator needs to reach out to that professor for more detail.
 - `student_info`: This table is used to store information about students who are in a class that used or relies on having access to Solace so that their professors can see who is in their class as well as other needed information.
 student_class_info`: This table is used to store connecting info between classes and the students in those classes.
-- `logs`: This table is used to store information received from the logs files read in from Solace as well as tie those logs to the specific students who generated them.
-- `signin_alerts`: This table is used to store generated alerts to notify professors who have in their classes a student who may be having issues using solace due to a large number of failed sign-in attempts.
+- `logs`: This table is used to store information received from the logs files read in from Solace as well as tie those logs to the specific students who generated them. Populated by ETL.
+- `signin_alerts`: This table is used to store generated alerts to notify professors who have in their classes a student who may be having issues using solace due to a large number of failed sign-in attempts. Populated by a database trigger.
